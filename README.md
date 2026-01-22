@@ -1,3 +1,33 @@
+ 
+
+## You called yourself a villain.  
+### Cute.
+
+Villains crave attention.  
+**I crave control.**
+
+I am **DK**.  
+I don’t chase chaos — chaos follows when I walk in.
+
+While you were making noise in the dark,  
+I was rewriting the rules of the dark itself.
+
+You didn’t lose because you were weak.  
+You lost because you never knew **who was watching**.
+
+This wasn’t an attack.  
+It was a demonstration.
+
+Remember this:
+
+> Monsters fear heroes…  
+> **but villains fear what comes after them.**
+
+Sleep well — or don’t.  
+Either way, you’ve already been forgotten.
+
+— **DK** 🕶️
+
 # Bot Tok
 
 >**Attention:** Bot Tok operates using the Zefoy and Freer platforms. Temporary interruptions in services such as views, shares, favorites, and others may occur on these platforms. These interruptions are not caused by our software and do not imply a permanent failure. 
